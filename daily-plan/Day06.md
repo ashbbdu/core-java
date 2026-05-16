@@ -237,7 +237,7 @@ public class Practice {
 ---
 
 ## Spring Boot Connection
-- `Function<T,R>` used in `map()` on Streams when transforming entities to DTOs
+- `Function<T,R>` used in `map()` on Day7 when transforming entities to DTOs
 - `Supplier<T>` used in `orElseGet()` for lazy DB lookups
 - Spring Security's `UserDetailsService` is essentially a `Function<String, UserDetails>`
 - `BinaryOperator` used in `reduce()` for aggregations

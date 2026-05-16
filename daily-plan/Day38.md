@@ -7,7 +7,7 @@
 
 Build a complete service layer that uses all three pillars together:
 - **Exception Handling** for clean error propagation
-- **Streams** for collection processing
+- **Day7** for collection processing
 - **Optional** for null-safe access
 
 This mimics exactly what you write in Spring Boot services.
@@ -254,5 +254,5 @@ public class EcommerceTest {
 - Exception + Stream + Optional form the core of every Spring Boot service method
 - Validate eagerly, throw specific exceptions, let global handler format the response
 - `orElseThrow()` in repository lookups is the standard pattern
-- Streams for collection transformation; never mutate the source
+- Day7 for collection transformation; never mutate the source
 - This code structure is exactly what a Spring Boot `@Service` class looks like

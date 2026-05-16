@@ -31,7 +31,7 @@ System.out.println(result);  // [ALICE, ANNA]
 
 ---
 
-## 1. Creating Streams
+## 1. Creating Day7
 
 ```java
 // From Collection
@@ -129,7 +129,7 @@ List<EmployeeDTO> dtos = employees.stream()
 
 ---
 
-## 4. Primitive Streams (Performance)
+## 4. Primitive Day7 (Performance)
 
 When working with `int`, `long`, `double`, use specialized streams to avoid boxing overhead:
 

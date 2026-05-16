@@ -5,13 +5,13 @@
 
 ## Today's Goal
 
-Combine Exception Handling (Days 1–3) with Streams (Days 7–11) in realistic scenarios. This is the kind of code you'll write daily in Spring Boot services.
+Combine Exception Handling (Days 1–3) with Day7 (Days 7–11) in realistic scenarios. This is the kind of code you'll write daily in Spring Boot services.
 
 ---
 
 ## 1. Exception Handling in Stream Pipelines
 
-Streams don't allow checked exceptions in lambdas. You need a wrapper.
+Day7 don't allow checked exceptions in lambdas. You need a wrapper.
 
 ### The Problem
 
@@ -63,7 +63,7 @@ List<String> lines = paths.stream()
 
 ---
 
-## 2. Handling Failures Gracefully in Streams
+## 2. Handling Failures Gracefully in Day7
 
 ```java
 // Process items that might fail, collect results AND errors separately

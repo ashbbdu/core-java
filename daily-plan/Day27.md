@@ -8,7 +8,7 @@
 Java provides three main approaches to file I/O:
 1. **Classic I/O** — `File`, `FileReader`, `BufferedReader`, `FileWriter`
 2. **NIO (New I/O)** — `Path`, `Files`, `Paths` (Java 7+) — modern, preferred
-3. **NIO.2 with Streams** — Files + Stream API (Java 8+) — most expressive
+3. **NIO.2 with Day7** — Files + Stream API (Java 8+) — most expressive
 
 ---
 
