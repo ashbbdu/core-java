@@ -59,6 +59,22 @@ public class Implementation {
 
 //        get top 3 salaries
 
+        List<Employees> topThreeSalaries = emp.stream()
+                .sorted(Comparator.comparing(Employees::getSalary).reversed()).distinct().limit(3).toList();
 
+
+
+
+        System.out.println(topThreeSalaries);
+
+        List<String> topThreeSalariesString = emp.stream()
+                .sorted(Comparator.comparing(Employees::getSalary).reversed()).distinct()
+                .limit(3).map(Employees::getDepartment).toList();
+
+        System.out.println(topThreeSalariesString);
+
+//        skip
+        List<Integer> skip = Arrays.asList(1,2,3,4,5,6);
+        System.out.println(skip.stream().skip(2).toList());
     }
 }
